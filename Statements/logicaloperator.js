@@ -25,7 +25,7 @@
 //     }
 
 
-score = 59
+score = "cfhgfh"
 if (score < 0 || score > 100) {
     console.log ("Invalid score")}
 
@@ -47,5 +47,5 @@ if (score < 0 || score > 100) {
 
 let response
 if (response){
-    
+
 }
